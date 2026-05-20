@@ -20,6 +20,7 @@ npx skills add millionco/skills/<skill-name>
 
 | Skill | What it does |
 |---|---|
+| [`budge`](./skills/budge) | Drop a floating control bar on the page after an atomic CSS / Tailwind change so the user can fine-tune the value with arrow keys |
 | [`grug`](./skills/grug) | Respond in grug voice — simple, blunt, cave-developer wisdom on any topic |
 | [`paper-flex`](./skills/paper-flex) | Convert Paper canvas / design nodes from absolute positioning to flex without losing pixels |
 | [`paper-to-code-components`](./skills/paper-to-code-components) | Turn Paper designs into React/Next code with component boundaries identified before JSX grows |
