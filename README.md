@@ -1,0 +1,32 @@
+# skills
+
+Agent skills published by Million Software, Inc.
+
+## Install
+
+Install everything in this repo into your local agent (Claude Code, Cursor, Codex, etc.):
+
+```bash
+npx skills add millionco/skills
+```
+
+Or pick a single skill:
+
+```bash
+npx skills add millionco/skills/<skill-name>
+```
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| [`grug`](./skills/grug) | Respond in grug voice — simple, blunt, cave-developer wisdom on any topic |
+| [`paper-flex`](./skills/paper-flex) | Convert Paper canvas / design nodes from absolute positioning to flex without losing pixels |
+| [`paper-to-code-components`](./skills/paper-to-code-components) | Turn Paper designs into React/Next code with component boundaries identified before JSX grows |
+| [`tailwind-token-consolidation`](./skills/tailwind-token-consolidation) | Shrink the number of CSS custom properties / Tailwind v4 tokens in `globals.css` while preserving visuals |
+
+Each skill folder has its own `README.md` (short summary) and `SKILL.md` (full agent instructions).
+
+## License
+
+MIT © Million Software, Inc.
