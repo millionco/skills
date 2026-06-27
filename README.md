@@ -24,6 +24,7 @@ npx skills add millionco/skills/<skill-name>
 | [`grug`](./skills/grug) | Respond in grug voice — simple, blunt, cave-developer wisdom on any topic |
 | [`paper-flex`](./skills/paper-flex) | Convert Paper canvas / design nodes from absolute positioning to flex without losing pixels |
 | [`paper-to-code-components`](./skills/paper-to-code-components) | Turn Paper designs into React/Next code with component boundaries identified before JSX grows |
+| [`reconcile-paper-sync`](./skills/reconcile-paper-sync) | Make a built Paper-derived app match the design, using a local paper-sync project as the canonical render: port real fonts, then screenshot-diff against `?preview#<frame>` |
 | [`tailwind-token-consolidation`](./skills/tailwind-token-consolidation) | Shrink the number of CSS custom properties / Tailwind v4 tokens in `globals.css` while preserving visuals |
 
 Each skill folder has its own `README.md` (short summary) and `SKILL.md` (full agent instructions).
